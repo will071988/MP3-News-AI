@@ -1,0 +1,21 @@
+[project]
+name = "mp3news-api"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.110",
+  "uvicorn[standard]>=0.29",
+  "pydantic>=2.6",
+  "pydantic-settings>=2.2",
+  "celery>=5.4",
+  "redis>=5.0",
+  "sqlalchemy>=2.0",
+  "psycopg[binary]>=3.1",
+]
+
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.uvicorn]
+factory = false
